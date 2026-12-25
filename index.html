@@ -10,8 +10,8 @@
     <meta property="og:description" content="A free, lightweight, and efficient game engine with data-driven ECS architecture. Build 2D and 3D games with Lua or C++ and deploy to 6 platforms.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.doriax.org/">
-    <meta property="og:image" content="https://www.doriax.org/screenshots/editor-lighthouse.png">
-    <meta property="og:image:alt" content="Doriax Engine editor showing the Lighthouse water scene">
+    <meta property="og:image" content="https://www.doriax.org/screenshots/social-card.jpg">
+    <meta property="og:image:alt" content="The Doriax editor with a 3D scene of an alley at night">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@doriaxengine">
     <link rel="icon" type="image/png" href="logo/favicon.png">
@@ -44,6 +44,7 @@
                 <span></span>
             </button>
             <ul class="nav-links" id="navLinks">
+                <li><a href="#v09">v0.9</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#editor">Editor</a></li>
                 <li><a href="#examples">Examples</a></li>
@@ -68,6 +69,8 @@
                     Lightweight engine<br>
                     <span class="hero-gradient">for 2D &amp; 3D games</span>
                 </h1>
+            </div>
+            <div class="hero-intro">
                 <p class="hero-subtitle">
                     A lightweight, efficient, and straightforward open-source game engine.
                     Built with <strong>data-driven design</strong> and <strong>ECS architecture</strong>
@@ -108,7 +111,91 @@
             </div>
             <div class="hero-visual">
                 <div class="hero-screenshot-wrapper">
-                    <img src="screenshots/editor-lighthouse.png" alt="Doriax Engine Editor - Lighthouse water scene" class="hero-screenshot" loading="eager">
+                    <img src="screenshots/editor-night-alley.webp" alt="The Doriax editor with a 3D scene of an alley at night, lit by neon and lanterns" class="hero-screenshot" width="1920" height="1055" loading="eager">
+                </div>
+                <p class="image-caption">The editor of the coming v0.9. <a href="#v09">See what is new &rarr;</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming in v0.9 -->
+    <section class="section next" id="v09">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Next release</span>
+                <h2 class="section-title">Coming in<br><span class="text-gradient">Doriax Engine v0.9</span></h2>
+                <p class="section-subtitle">The next version is almost ready. If you can&apos;t wait, everything below already works in the <a href="#download">latest unstable build</a>.</p>
+            </div>
+            <div class="next-rows">
+                <div class="next-row">
+                    <div class="next-text">
+                        <span class="section-tag">Visual scripting</span>
+                        <h3>Connect nodes, get real code</h3>
+                        <p>Logic graphs build a script from events and actions, and the editor turns them into Lua or C++. Shader graphs do the same for materials, skies, water and post-processing, with a live preview.</p>
+                        <p class="next-links"><a href="https://docs.doriax.org/unstable/editor/logic-graphs/">Logic graphs</a> &middot; <a href="https://docs.doriax.org/unstable/editor/shader-graphs/">Shader graphs</a></p>
+                    </div>
+                    <div class="next-image">
+                        <img src="screenshots/editor-logic-graph.webp" alt="A logic graph in the Doriax editor: events, the nodes they run and the values those read" width="1920" height="1055" loading="lazy">
+                    </div>
+                </div>
+                <div class="next-row">
+                    <div class="next-text">
+                        <span class="section-tag">Characters &amp; physics</span>
+                        <h3>Walk, climb stairs, fall down</h3>
+                        <p>Character controllers for 2D and 3D handle slopes, steps and moving platforms. Models can turn into ragdolls, reach for a point with inverse kinematics, and wear cloth that moves with them.</p>
+                        <p class="next-links"><a href="https://docs.doriax.org/unstable/tutorials/3d-character/">3D characters</a> &middot; <a href="https://docs.doriax.org/unstable/manual/physics/#3d-ragdolls">Ragdolls</a> &middot; <a href="https://docs.doriax.org/unstable/manual/physics/#3d-soft-bodies">Soft bodies</a></p>
+                    </div>
+                    <div class="next-image">
+                        <img src="screenshots/editor-ragdoll.webp" alt="The capsules of a character&apos;s ragdoll in the Doriax editor" width="1920" height="1055" loading="lazy">
+                    </div>
+                </div>
+                <div class="next-row">
+                    <div class="next-text">
+                        <span class="section-tag">2D</span>
+                        <h3>Paint levels, rig characters</h3>
+                        <p>A tilemap editor with brushes, stamps and fill. Sprite sheets packed from separate images. 2D skeletons that bend a drawing, with their own ragdolls and inverse kinematics.</p>
+                        <p class="next-links"><a href="https://docs.doriax.org/unstable/editor/tilemap-editor/">Tilemap editor</a> &middot; <a href="https://docs.doriax.org/unstable/editor/sprite-sheets/">Sprite sheets</a> &middot; <a href="https://docs.doriax.org/unstable/manual/2d-skeletons/">2D skeletons</a></p>
+                    </div>
+                    <div class="next-image">
+                        <img src="screenshots/editor-tilemap.webp" alt="Painting a platform with the Tilemap Editor of Doriax" width="1920" height="1055" loading="lazy">
+                    </div>
+                </div>
+                <div class="next-row">
+                    <div class="next-text">
+                        <span class="section-tag">Rendering</span>
+                        <h3>Oceans, sunbeams and many lights</h3>
+                        <p>Ocean waves and surf, volumetric fog with light shafts, HDR skies, better ambient occlusion, clustered lighting for scenes with many lights, and compute shaders.</p>
+                        <p class="next-links"><a href="https://docs.doriax.org/unstable/manual/rendering-pipeline/">Rendering</a> &middot; <a href="https://docs.doriax.org/unstable/manual/compute-shaders/">Compute shaders</a></p>
+                    </div>
+                    <div class="next-image">
+                        <img src="screenshots/editor-sailing-ship.webp" alt="A sailing ship in a turquoise lagoon, open in the Doriax editor" width="1920" height="1055" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="next-grid">
+                <div class="next-card">
+                    <h4>Multiplayer</h4>
+                    <p>Remote calls and entities that follow the server, with an optional server build that runs without a window. <a href="https://docs.doriax.org/unstable/manual/multiplayer/">Multiplayer</a></p>
+                </div>
+                <div class="next-card">
+                    <h4>Plugins</h4>
+                    <p>Add native code for each platform, or your own windows and tools inside the editor, in Lua or C++. <a href="https://docs.doriax.org/unstable/manual/plugins/">Plugins</a></p>
+                </div>
+                <div class="next-card">
+                    <h4>Debugger</h4>
+                    <p>Breakpoints, stepping and variables for Lua and C++ scripts, in the editor or in your IDE. <a href="https://docs.doriax.org/unstable/editor/ide-integration/">IDE integration</a></p>
+                </div>
+                <div class="next-card">
+                    <h4>Rich text &amp; scroll views</h4>
+                    <p>Colors, icons, links, tables and moving letters in one text, and lists that scroll. <a href="https://docs.doriax.org/unstable/manual/rich-text/">Rich text</a></p>
+                </div>
+                <div class="next-card">
+                    <h4>Pixel-perfect 2D</h4>
+                    <p>Pixel snapping, integer scaling and smooth scrolling for low resolution games. <a href="https://docs.doriax.org/unstable/manual/multiple-resolutions/">Resolutions</a></p>
+                </div>
+                <div class="next-card">
+                    <h4>A quicker editor</h4>
+                    <p>Large scenes open, change and undo much faster, and the editor rests while nothing moves.</p>
                 </div>
             </div>
         </div>
@@ -118,7 +205,7 @@
     <section class="section video-section" id="video">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Release Highlights</span>
+                <span class="section-tag">Current release</span>
                 <h2 class="section-title">What&apos;s new in<br><span class="text-gradient">Doriax Engine v0.8</span></h2>
                 <p class="section-subtitle">A walkthrough of the new features — water, terrain foliage, post-processing, and more.</p>
             </div>
@@ -150,11 +237,11 @@
                 </div>
                 <div class="feature-card">
                     <h3>Built-in Editor</h3>
-                    <p>A powerful visual editor with scene hierarchy, properties inspector, animation timeline, code editor, and resource management — all integrated.</p>
+                    <p>A powerful visual editor with scene hierarchy, properties inspector, animation timeline, code editor, terrain tools, and resource management — all integrated.</p>
                 </div>
                 <div class="feature-card">
                     <h3>AI Assistant</h3>
-                    <p>A built-in AI chat that acts as an agent inside the editor. Describe what you want in plain language and it creates entities, writes and edits Lua or C++ scripts, and builds your project — right where you work.</p>
+                    <p>A built-in AI chat that acts as an agent inside the editor. Describe what you want in plain language and it creates entities, writes and edits Lua or C++ scripts, and builds your project — right where you work. Outside agents can do the same through the <a href="https://docs.doriax.org/editor/mcp-server/">MCP server</a>.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Lua &amp; C++</h3>
@@ -170,11 +257,11 @@
                 </div>
                 <div class="feature-card">
                     <h3>PBR Rendering</h3>
-                    <p>Physically-based rendering with dynamic shadows, global illumination, fog, sky system, and advanced material support for photorealistic visuals.</p>
+                    <p>Physically-based rendering with dynamic shadows, image-based lighting, ambient occlusion, reflections, water, fog, and post-processing passes you can write yourself.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Physics Engine</h3>
-                    <p>Integrated 2D and 3D physics powered by Box2D and Jolt Physics. Rigid bodies, joints, collision detection, and more out of the box.</p>
+                    <p>Integrated 2D and 3D physics powered by Box2D and Jolt Physics. Rigid bodies, joints, sensors, ray casts, and buoyancy out of the box.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Open Source &amp; Free</h3>
@@ -210,6 +297,10 @@
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                         Code Editor
                     </button>
+                    <button class="editor-tab" data-tab="graphs">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="7" height="6" rx="1"/><rect x="15" y="14" width="7" height="6" rx="1"/><path d="M9 7h2a2 2 0 0 1 2 2v6a2 2 0 0 0 2 2"/></svg>
+                        Shader Graphs
+                    </button>
                     <button class="editor-tab" data-tab="ui">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
                         UI System
@@ -221,24 +312,28 @@
                 </div>
                 <div class="editor-preview">
                     <div class="editor-preview-image active" data-tab="3d">
-                        <img src="screenshots/editor-lost-slime-3d.png" alt="3D platformer level with a selected character in Doriax Engine" loading="lazy">
+                        <img src="screenshots/editor-lost-slime-3d.webp" alt="3D platformer level with a selected character in Doriax Engine" loading="lazy">
                     </div>
                     <div class="editor-preview-image" data-tab="2d">
-                        <img src="screenshots/editor-2d-sprite.png" alt="2D sprite and tilemap editing in Doriax Engine" loading="lazy">
+                        <img src="screenshots/editor-tilemap.webp" alt="Tilemap editing in Doriax Engine" loading="lazy">
                     </div>
                     <div class="editor-preview-image" data-tab="animation">
-                        <img src="screenshots/editor-bones.png" alt="Skeletal animation and bones in Doriax Engine" loading="lazy">
+                        <img src="screenshots/editor-animation.webp" alt="Skeletal animation on the timeline of Doriax Engine" loading="lazy">
                     </div>
                     <div class="editor-preview-image" data-tab="code">
-                        <img src="screenshots/editor-code-spROPERTY.png" alt="C++ scripting with editor-exposed properties in Doriax Engine" loading="lazy">
+                        <img src="screenshots/editor-code-properties.webp" alt="C++ scripting with editor-exposed properties in Doriax Engine" loading="lazy">
+                    </div>
+                    <div class="editor-preview-image" data-tab="graphs">
+                        <img src="screenshots/editor-shader-graph.webp" alt="A shader graph with its live preview in Doriax Engine" loading="lazy">
                     </div>
                     <div class="editor-preview-image" data-tab="ui">
-                        <img src="screenshots/runtime-first-ui-scene.png" alt="UI design tools in Doriax Engine" loading="lazy">
+                        <img src="screenshots/editor-ui.webp" alt="UI design tools in Doriax Engine" loading="lazy">
                     </div>
                     <div class="editor-preview-image" data-tab="ai">
                         <img src="screenshots/editor-ai-chat.png" alt="AI assistant creating entities and scripts in Doriax Engine" loading="lazy">
                     </div>
                 </div>
+                <p class="image-caption">Shader graphs and the Tilemap Editor arrive with v0.9.</p>
             </div>
         </div>
     </section>
@@ -278,7 +373,7 @@
             <div class="examples-grid">
                 <div class="example-card">
                     <a href="https://doriaxengine.github.io/lostslime3d/" target="_blank" rel="noopener noreferrer" class="example-image">
-                        <img src="screenshots/editor-lost-slime-3d.png" alt="Lost Slime 3D level open in the Doriax editor" loading="lazy">
+                        <img src="screenshots/editor-lost-slime-3d.webp" alt="Lost Slime 3D level open in the Doriax editor" loading="lazy">
                     </a>
                     <div class="example-body">
                         <div class="example-info">
@@ -293,7 +388,7 @@
                 </div>
                 <div class="example-card">
                     <a href="https://doriaxengine.github.io/lostslime/" target="_blank" rel="noopener noreferrer" class="example-image">
-                        <img src="screenshots/editor-2d-sprite.png" alt="Lost Slime level open in the Doriax 2D editor" loading="lazy">
+                        <img src="screenshots/editor-lost-slime.webp" alt="Lost Slime level open in the Doriax 2D editor" loading="lazy">
                     </a>
                     <div class="example-body">
                         <div class="example-info">
@@ -308,7 +403,7 @@
                 </div>
                 <div class="example-card">
                     <a href="https://doriaxengine.github.io/tappyplane/" target="_blank" rel="noopener noreferrer" class="example-image">
-                        <img src="screenshots/editor-play-mode.png" alt="Tappy Plane running in the Doriax editor's play mode" loading="lazy">
+                        <img src="screenshots/editor-tappy-plane.webp" alt="Tappy Plane running in the Doriax editor's play mode" loading="lazy">
                     </a>
                     <div class="example-body">
                         <div class="example-info">
@@ -323,7 +418,7 @@
                 </div>
                 <div class="example-card">
                     <a href="https://doriaxengine.github.io/bastionvale/" target="_blank" rel="noopener noreferrer" class="example-image">
-                        <img src="screenshots/editor-bastion-vale.png" alt="Bastion Vale tower defence map open in the Doriax editor" loading="lazy">
+                        <img src="screenshots/editor-bastion-vale.webp" alt="Bastion Vale tower defence map open in the Doriax editor" loading="lazy">
                     </a>
                     <div class="example-body">
                         <div class="example-info">
@@ -347,125 +442,116 @@
                 <span class="section-tag">Gallery</span>
                 <h2 class="section-title">See the engine<br><span class="text-gradient">in action</span></h2>
             </div>
+            <div class="gallery-grid gallery-film">
+                <div class="gallery-item" data-full="screenshots/film-gates.webp">
+                    <img src="screenshots/film-gates.webp" alt="Red torii gates in a misty maple forest" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>A Thousand Gates</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/film-reef.webp">
+                    <img src="screenshots/film-reef.webp" alt="Fish and corals in a reef, with shafts of light" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Coral Reef</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/film-fjord.webp">
+                    <img src="screenshots/film-fjord.webp" alt="Red cabins under an aurora, mirrored in a fjord" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Northern Lights</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/film-nave.webp">
+                    <img src="screenshots/film-nave.webp" alt="A cherry tree in a flooded gothic nave with stained glass" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>The Drowned Nave</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/film-lagoon.webp">
+                    <img src="screenshots/film-lagoon.webp" alt="A lagoon with palms and a mountain on the horizon" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>The Lagoon</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/film-night.webp">
+                    <img src="screenshots/film-night.webp" alt="Paper cranes on the sea under the Milky Way" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>A Thousand Cranes</span>
+                    </div>
+                </div>
+            </div>
+            <p class="gallery-note">Frames of <em>A Thousand Paper Cranes</em>, a short film with scenes made and rendered in Doriax.</p>
             <div class="gallery-grid">
-                <div class="gallery-item" data-full="screenshots/editor-lighthouse.png">
-                    <img src="screenshots/editor-lighthouse.png" alt="Lighthouse island with water, buoys and floating crates in the editor" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-night-alley.webp">
+                    <img src="screenshots/editor-night-alley.webp" alt="Alley at night with neon signs and vending machines in the editor" loading="lazy">
                     <div class="gallery-overlay">
-                        <span>Lighthouse Water Scene</span>
+                        <span>Night Alley</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-pirate-adventure.png">
-                    <img src="screenshots/editor-pirate-adventure.png" alt="3D pirate adventure scene with SSAO and reflections" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-sailing-ship.webp">
+                    <img src="screenshots/editor-sailing-ship.webp" alt="Sailing ship in a turquoise lagoon in the editor" loading="lazy">
                     <div class="gallery-overlay">
-                        <span>Pirate Adventure Scene</span>
+                        <span>Sailing Ship</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-ai-chat.png">
-                    <img src="screenshots/editor-ai-chat.png" alt="AI assistant creating entities in the editor" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-cove.webp">
+                    <img src="screenshots/editor-cove.webp" alt="Terrain of a cove with grass, cliffs and the sea at sunset" loading="lazy">
                     <div class="gallery-overlay">
-                        <span>AI Assistant</span>
+                        <span>Cove Terrain</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-rainforest.png">
-                    <img src="screenshots/editor-rainforest.png" alt="Dense rainforest scene with terrain, foliage and water" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-postprocess.webp">
+                    <img src="screenshots/editor-postprocess.webp" alt="A 3D level drawn with outlines by a post-processing pass" loading="lazy">
                     <div class="gallery-overlay">
-                        <span>Rainforest Scene</span>
+                        <span>Post-processing</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-office-scene.png">
-                    <img src="screenshots/editor-office-scene.png" alt="PBR-lit office scene in the editor" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-bastion-vale.webp">
+                    <img src="screenshots/editor-bastion-vale.webp" alt="Snowy tower defence map in the editor" loading="lazy">
                     <div class="gallery-overlay">
-                        <span>PBR Office Scene</span>
+                        <span>Tower Defence</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-lost-slime-3d.png">
-                    <img src="screenshots/editor-lost-slime-3d.png" alt="3D platformer level with a selected character" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>3D Platformer</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-3d-scene2.png">
-                    <img src="screenshots/editor-3d-scene2.png" alt="3D loft interior with character in the editor" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Loft Interior Scene</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-bastion-vale.png">
-                    <img src="screenshots/editor-bastion-vale.png" alt="Snowy tower defence map with global illumination settings" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Global Illumination</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-lighting.png">
-                    <img src="screenshots/editor-lighting.png" alt="Directional light and dynamic shadow settings" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Dynamic Lighting</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-2d-sprite.png">
-                    <img src="screenshots/editor-2d-sprite.png" alt="2D sprite editing with tilemap" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>2D Sprites</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-reflections.png">
-                    <img src="screenshots/editor-reflections.png" alt="Screen-space reflections settings" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Reflections (SSR)</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-fog.png">
-                    <img src="screenshots/editor-fog.png" alt="Linear fog settings on an outdoor terrain scene" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Atmospheric Fog</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-bones.png">
-                    <img src="screenshots/editor-bones.png" alt="Skeletal animation and bone editing" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Bone System</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-terrain.png">
-                    <img src="screenshots/editor-terrain.png" alt="Terrain editor with sculpt brushes and PBR paint layers" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-terrain.webp">
+                    <img src="screenshots/editor-terrain.webp" alt="Terrain editor with sculpt brushes and paint layers" loading="lazy">
                     <div class="gallery-overlay">
                         <span>Terrain Editor</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/editor-3d-scene.png">
-                    <img src="screenshots/editor-3d-scene.png" alt="3D Scene with models and terrain" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>3D Scene</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-code-spROPERTY.png">
-                    <img src="screenshots/editor-code-spROPERTY.png" alt="C++ scripting with editor properties" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>C++ Properties</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-play-mode.png">
-                    <img src="screenshots/editor-play-mode.png" alt="2D game running in the editor's play mode" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Play Mode</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/sprite-slicer-tool.png">
-                    <img src="screenshots/sprite-slicer-tool.png" alt="Sprite slicer tool with animation frames" loading="lazy">
-                    <div class="gallery-overlay">
-                        <span>Sprite Slicer</span>
-                    </div>
-                </div>
-                <div class="gallery-item" data-full="screenshots/editor-create-entity.png">
-                    <img src="screenshots/editor-create-entity.png" alt="Physics body and collider shape on a platform" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-physics.webp">
+                    <img src="screenshots/editor-physics.webp" alt="Physics body and collider shape on a platform" loading="lazy">
                     <div class="gallery-overlay">
                         <span>Physics</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-full="screenshots/runtime-first-ui-scene.png">
-                    <img src="screenshots/runtime-first-ui-scene.png" alt="Game UI design in editor" loading="lazy">
+                <div class="gallery-item" data-full="screenshots/editor-bones.webp">
+                    <img src="screenshots/editor-bones.webp" alt="A character with its skeleton shown in the editor" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Skeletons</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/editor-shader-graph.webp">
+                    <img src="screenshots/editor-shader-graph.webp" alt="A shader graph with its live preview" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Shader Graph</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/editor-code.webp">
+                    <img src="screenshots/editor-code.webp" alt="Lua completion in the code editor" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Code Editor</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/editor-ui.webp">
+                    <img src="screenshots/editor-ui.webp" alt="A title menu being designed in a UI scene" loading="lazy">
                     <div class="gallery-overlay">
                         <span>UI Design</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-full="screenshots/editor-tappy-plane.webp">
+                    <img src="screenshots/editor-tappy-plane.webp" alt="2D game running in the editor&apos;s play mode" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Play Mode</span>
                     </div>
                 </div>
             </div>
@@ -642,6 +728,7 @@
                 <div class="footer-links">
                     <h4>Engine</h4>
                     <ul>
+                        <li><a href="#v09">Coming in v0.9</a></li>
                         <li><a href="#video">What&apos;s New</a></li>
                         <li><a href="#features">Features</a></li>
                         <li><a href="#editor">Editor</a></li>

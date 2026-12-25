@@ -298,19 +298,16 @@ a:hover {
    Hero
    ============================== */
 .hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding: 120px 0 80px;
+    padding: 136px 0 80px;
     position: relative;
     overflow: hidden;
 }
 
 .hero-container {
     display: grid;
-    grid-template-columns: 1fr 1.12fr;
+    grid-template-columns: 1fr 1fr;
     gap: 48px;
-    align-items: center;
+    align-items: end;
     position: relative;
     z-index: 1;
 }
@@ -327,11 +324,10 @@ a:hover {
 }
 
 .hero-title {
-    font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+    font-size: clamp(2.1rem, 4.8vw, 3.9rem);
     font-weight: 700;
     line-height: 1.12;
     letter-spacing: -0.02em;
-    margin-bottom: 24px;
     white-space: nowrap;
 }
 
@@ -342,9 +338,8 @@ a:hover {
 .hero-subtitle {
     font-size: 1.15rem;
     color: var(--text-secondary);
-    line-height: 1.8;
-    margin-bottom: 40px;
-    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 28px;
 }
 
 .hero-subtitle strong {
@@ -356,7 +351,7 @@ a:hover {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
-    margin-bottom: 48px;
+    margin-bottom: 24px;
 }
 
 .hero-actions .btn-lg {
@@ -396,6 +391,7 @@ a:hover {
 
 .hero-visual {
     position: relative;
+    grid-column: 1 / -1;
 }
 
 .hero-screenshot-wrapper {
@@ -409,6 +405,89 @@ a:hover {
     width: 100%;
     display: block;
     border-radius: var(--radius-lg);
+}
+
+.image-caption {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* ==============================
+   Coming in the next version
+   ============================== */
+.next {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.next-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+}
+
+.next-row {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 56px;
+    align-items: center;
+}
+
+.next-row:nth-child(even) {
+    grid-template-columns: 1.6fr 1fr;
+}
+
+.next-row:nth-child(even) .next-text {
+    order: 1;
+}
+
+.next-text h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+}
+
+.next-text p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.next-text .next-links {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.next-image {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.next-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 48px;
+    margin-top: 72px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border-color);
+}
+
+.next-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.next-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
 }
 
 /* ==============================
@@ -580,7 +659,7 @@ a:hover {
     overflow: hidden;
     border: 1px solid var(--border-color);
     background: var(--bg-card);
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 1920 / 1055;
 }
 
 .editor-preview-image {
@@ -598,6 +677,7 @@ a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top;
 }
 
 /* ==============================
@@ -662,7 +742,7 @@ a:hover {
 
 .example-image {
     display: block;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 1920 / 1055;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -721,7 +801,18 @@ a:hover {
     overflow: hidden;
     cursor: pointer;
     border: 1px solid var(--border-color);
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 1920 / 1055;
+}
+
+.gallery-film {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery-note {
+    margin: 20px 0 48px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
 }
 
 .gallery-item:hover {
@@ -1361,14 +1452,33 @@ a:hover {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .download-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .next-row,
+    .next-row:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .next-row:nth-child(even) .next-text {
+        order: 0;
+    }
+
+    .next-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .hero-container {
         grid-template-columns: 1fr;
-        gap: 48px;
+        gap: 28px;
         text-align: center;
     }
 
     .hero-subtitle {
-        margin: 0 auto 40px;
+        max-width: 640px;
+        margin: 0 auto 28px;
     }
 
     .hero-actions {
@@ -1427,12 +1537,13 @@ a:hover {
         gap: 32px;
     }
 
-    .download-cards {
+    .gallery-grid,
+    .next-grid {
         grid-template-columns: 1fr;
     }
 
-    .gallery-grid {
-        grid-template-columns: 1fr;
+    .next-rows {
+        gap: 56px;
     }
 
     .examples-grid {
@@ -1462,8 +1573,7 @@ a:hover {
     }
 
     .hero {
-        min-height: auto;
-        padding: 120px 0 60px;
+        padding: 112px 0 60px;
     }
 
     .hero-title {
